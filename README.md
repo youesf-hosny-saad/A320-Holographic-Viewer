@@ -41,7 +41,7 @@ Drag-drop a .glb on the page, use `?glb=/models/a320.glb`, or the "Load my GLB" 
 - KTX2 output needs the `toktx` CLI.
 
 ## License and credits
-Copyright (c) 2026 Eng. Hosny Saad Rashad. Released under the [MIT License](LICENSE). Livery and aircraft markings are reproduced from reference photos supplied by the owner; Airbus and A320 are trademarks of their respective owners and this project is not affiliated with Airbus.
+Copyright (c) 2026 Eng. Yousef Hosny Saad. Released under the [MIT License](LICENSE). Livery and aircraft markings are reproduced from reference photos supplied by the owner; Airbus and A320 are trademarks of their respective owners and this project is not affiliated with Airbus.
 
 ## Contributing
 See [CONTRIBUTING.md](CONTRIBUTING.md).
