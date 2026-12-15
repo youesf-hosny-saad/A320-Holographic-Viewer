@@ -1,6 +1,6 @@
 # Contributing
 
-Owner and maintainer: Eng. Hosny Saad Rashad.
+Owner and maintainer: Eng. Yousef Hosny Saad.
 
 1. Fork and create a branch.
 2. `npm install`, then `npm run dev`.
