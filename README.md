@@ -2,7 +2,7 @@
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![Three.js](https://img.shields.io/badge/three.js-WebGL2-black) ![TypeScript](https://img.shields.io/badge/TypeScript-Vite-3178c6)
 
-Owner and developer: **Eng. Hosny Saad Rashad**
+Owner and developer: **Eng. Yousef Hosny Saad**
 
 Three.js / WebGL2 / Vite + TypeScript.
 
