@@ -1,0 +1,39 @@
+{
+  "name": "a320-holo-viewer",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-decoders.mjs",
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "bake": "node scripts/bake-textures.mjs"
+  },
+  "dependencies": {
+    "lil-gui": "^0.21.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3"
+  },
+  "private": false,
+  "description": "Interactive Airbus A320 viewer with photoreal, holographic wireframe, X-ray, cabin tunnel and cinematic modes (Three.js, WebGL2, Vite, TypeScript).",
+  "author": "Eng. Hosny Saad Rashad",
+  "license": "MIT",
+  "keywords": [
+    "threejs",
+    "webgl",
+    "airbus",
+    "a320",
+    "holographic",
+    "viewer",
+    "typescript",
+    "vite"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

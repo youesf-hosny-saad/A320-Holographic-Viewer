@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="author" content="Eng. Hosny Saad Rashad">
+<title>A320 · Holographic Production Viewer</title>
+<style>
+  html,body{margin:0;height:100%;background:#02050a;overflow:hidden;font-family:Inter,system-ui,Segoe UI,Roboto,sans-serif;color:#bfefff}
+  canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+  #hud{position:fixed;left:16px;top:16px;display:flex;flex-direction:column;gap:8px;z-index:5;user-select:none}
+  #modes{display:flex;gap:6px;flex-wrap:wrap}
+  .btn{background:rgba(0,30,50,.55);border:1px solid rgba(0,229,255,.45);color:#9defff;padding:7px 11px;font-size:12px;letter-spacing:.06em;
+       cursor:pointer;backdrop-filter:blur(6px);border-radius:3px;text-transform:uppercase}
+  .btn:hover{background:rgba(0,229,255,.18)} .btn.on{background:rgba(0,229,255,.28);color:#fff;box-shadow:0 0 12px rgba(0,229,255,.55)}
+  .btn b{opacity:.65;margin-right:6px}
+  #paths{display:flex;gap:6px;flex-wrap:wrap}
+  #info{position:fixed;right:16px;bottom:16px;width:320px;max-height:60vh;overflow:auto;background:rgba(0,18,32,.72);border:1px solid rgba(0,229,255,.4);
+        padding:12px 14px;font-size:12px;line-height:1.5;display:none;backdrop-filter:blur(8px);z-index:6}
+  #info h3{margin:0 0 6px;font-size:14px;color:#00e5ff;letter-spacing:.08em;text-transform:uppercase}
+  #info table{width:100%;border-collapse:collapse} #info td{padding:2px 0;border-bottom:1px solid rgba(0,229,255,.12)} #info td:first-child{color:#6fb7cc;width:42%}
+  #label{position:fixed;display:none;pointer-events:none;z-index:6;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#fff;
+         background:rgba(0,40,60,.7);border:1px solid #00e5ff;padding:3px 7px}
+  #leader{position:fixed;inset:0;pointer-events:none;z-index:5}
+  #status{position:fixed;left:16px;bottom:12px;font-size:11px;opacity:.7;z-index:5;max-width:60vw}
+  #loading{position:fixed;inset:0;background:#02050a;display:flex;align-items:center;justify-content:center;z-index:20;font-size:13px;letter-spacing:.2em;color:#00e5ff;transition:opacity .6s}
+  .lil-gui.root{--background-color:rgba(0,18,32,.8);--widget-color:#06364f;--focus-color:#0a5a80;--hover-color:#0a4a68;--text-color:#bfefff;--title-background-color:rgba(0,40,60,.9);--number-color:#00e5ff;--string-color:#00e5ff}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<svg id="leader"><polyline id="leaderLine" fill="none" stroke="#00e5ff" stroke-width="1.2" points=""/></svg>
+<div id="label"></div>
+<div id="hud"><div id="modes"></div><div id="paths"></div></div>
+<div id="info"></div>
+<div id="status"></div>
+<div id="loading">BUILDING A320 …</div>
+<script type="module" src="/src/main.ts"></script>
+<!-- A320 Holographic Viewer - Owner and developer: Eng. Hosny Saad Rashad - MIT License -->
+</body>
+</html>

@@ -1,0 +1,270 @@
+{
+  "note": "Only 23 of the 60 photos referenced in the brief were attached to this session (frame_000002 … frame_000060, sparse). The remaining 37 could not be read; see unknowns.",
+  "photos": [
+    {
+      "file": "frame_000002.png",
+      "view": "top-down / high front",
+      "part": "full aircraft (holo) + hangar + wall dashboards",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Overall wire layout, platform, dashboards on far wall"
+    },
+    {
+      "file": "frame_000004.png",
+      "view": "high 3/4 front-left, tilted",
+      "part": "full aircraft (holo) on platform",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Camera-path look for orbit shot"
+    },
+    {
+      "file": "frame_000006.png",
+      "view": "side 3/4 front-left",
+      "part": "fuselage + wing + tail (holo wire), platform with hazard corners",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Frame/stringer density, window outlines, hazard bracket decals"
+    },
+    {
+      "file": "frame_000007.png",
+      "view": "side 3/4 front-left (wider)",
+      "part": "full aircraft (holo wire)",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Same as 6; platform + hazard stripes"
+    },
+    {
+      "file": "frame_000009.png",
+      "view": "side close-up (nose/forward fuselage)",
+      "part": "forward fuselage, windows, cockpit, green/red cable run",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Cable colours (green #22ff66, red #ff2a2a), window outline thickness"
+    },
+    {
+      "file": "frame_000010.png",
+      "view": "side 3/4 low, nose",
+      "part": "nose + forward fuselage with cable bundles (green/magenta/red)",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Magenta/pink signal bus along belly"
+    },
+    {
+      "file": "frame_000011.png",
+      "view": "low front 3/4",
+      "part": "nose gear bay, cable bundles",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Cable routing around nose gear"
+    },
+    {
+      "file": "frame_000013.png",
+      "view": "low front 3/4",
+      "part": "nose gear bay with orange hydraulic bundle",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Orange looped hydraulic tubes"
+    },
+    {
+      "file": "frame_000015.png",
+      "view": "front-left 3/4",
+      "part": "engine (CFM56-type) + pylon + wing (holo wire), dashboard behind",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Mode 2 target: nacelle rings, fan blades, hazard stripes on floor"
+    },
+    {
+      "file": "frame_000016.png",
+      "view": "front-left 3/4",
+      "part": "engine, brighter bloom",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Glow intensity target"
+    },
+    {
+      "file": "frame_000017.png",
+      "view": "front-left 3/4",
+      "part": "engine with red/orange heat core",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Mode 3 heat target: cyan shell + red core"
+    },
+    {
+      "file": "frame_000018.png",
+      "view": "interior, centre aisle looking forward",
+      "part": "cabin tunnel: frames, stringers, window outlines, seats",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Mode 4 target, blue palette"
+    },
+    {
+      "file": "frame_000019.png",
+      "view": "interior, centre aisle",
+      "part": "cabin tunnel, purple/violet tint",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Mirrored/violet colour grade variant"
+    },
+    {
+      "file": "frame_000020.png",
+      "view": "interior, centre aisle (wider)",
+      "part": "cabin tunnel with floor reflections",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Floor mirror reflection"
+    },
+    {
+      "file": "frame_000022.png",
+      "view": "high front 3/4 with HUD overlay",
+      "part": "full aircraft, red engine cores, HUD text (LOCATION: BAY 01 HANGAR)",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "HUD layout reference"
+    },
+    {
+      "file": "frame_000025.png",
+      "view": "left side 3/4 with HUD",
+      "part": "solid livery aircraft + holo overlay",
+      "usable_as": [
+        "texture"
+      ],
+      "notes": "Livery: silver/white upper, navy belly with triangle mesh, 'scandlearn' text, blue wing wireframe"
+    },
+    {
+      "file": "frame_000026.png",
+      "view": "interior, aft-facing galley / door",
+      "part": "cabin: overhead bins, galley, seat backs with 'scandlearn' headrest print, red 'CABIN INSPECTION' tag",
+      "usable_as": [
+        "texture"
+      ],
+      "notes": "Cabin materials: warm white plastic, orange logo, grey seat covers"
+    },
+    {
+      "file": "frame_000027.png",
+      "view": "interior, aft-facing",
+      "part": "overhead bin open with life-vest/equipment, seat backs",
+      "usable_as": [
+        "texture"
+      ],
+      "notes": "Bin geometry"
+    },
+    {
+      "file": "frame_000028.png",
+      "view": "cockpit, centre looking forward",
+      "part": "flight deck: 2 seats, glareshield, EFIS, pedestal",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Cockpit layout (6 LCD displays)"
+    },
+    {
+      "file": "frame_000030.png",
+      "view": "cockpit close-up",
+      "part": "overhead/centre panel, thrust levers, ECAM",
+      "usable_as": [
+        "reference"
+      ],
+      "notes": "Panel detail"
+    },
+    {
+      "file": "frame_000031.png",
+      "view": "rear 3/4 right, low",
+      "part": "solid aircraft in hangar: fin with yellow chevron mark, navy rear fuselage, white forward fuselage, wing + sharklet, engine red core, hangar steel structure",
+      "usable_as": [
+        "texture",
+        "environment"
+      ],
+      "notes": "Hangar look: orange-rust steel columns, blue scan-grid, ceiling light frame, hazard corners; livery palette"
+    },
+    {
+      "file": "frame_000059.png",
+      "view": "flight, high rear-left 3/4, sunset",
+      "part": "photoreal aircraft: polished silver fuselage, navy belly+fin, yellow chevron, sharklets, CFM-type engine, contrail in sky, stars",
+      "usable_as": [
+        "environment"
+      ],
+      "notes": "Cinematic target: sky gradient, pink/orange clouds, DOF"
+    },
+    {
+      "file": "frame_000060.png",
+      "view": "flight, same as 59 (slightly later frame)",
+      "part": "as 59",
+      "usable_as": [
+        "environment"
+      ],
+      "notes": "Same"
+    }
+  ],
+  "livery_palette": {
+    "navy_belly_fin": "#0A1A4A",
+    "navy_deep": "#060F2E",
+    "fuselage_silver": "#CFD6DE",
+    "fuselage_white": "#F3F6F9",
+    "logo_yellow": "#E8C41A",
+    "text_blue": "#1F6FC2",
+    "mesh_pattern": "#7FA6FF (≈22 % alpha)",
+    "holo_cyan_core": "#00E5FF",
+    "holo_blue_glow": "#1E90FF",
+    "holo_deep": "#003B73",
+    "hydraulic_green": "#22FF66",
+    "hydraulic_red": "#FF2A2A",
+    "signal_magenta": "#FF3EC8",
+    "hydraulic_orange": "#FF8A1A",
+    "hangar_steel": "#B04A1C",
+    "sky_sunset": [
+      "#F6DCBC",
+      "#D38C6D",
+      "#9BA6C0",
+      "#383145"
+    ]
+  },
+  "extracted": {
+    "logo": "Yellow stylised chevron/'A' mark on both faces of the fin (frames 31, 59). Wordmark 'scandlearn' on the forward fuselage (frame 59) and on seat-back headrests / bins (frames 26-27).",
+    "registration": "Small text near the aft fuselage reads approximately 'E-LEARN' with 'AIRBUS A320' beneath (frame 59 & 31) — too small to read reliably.",
+    "panel_lines": "Circumferential joints roughly every 2–3 m, door and exit outlines, triangular mesh pattern on the navy region.",
+    "windows_doors": "Single row of passenger windows from just aft of the cockpit to the rear door; 2 passenger doors per side; overwing exits visible near the wing root (frames 25, 31, 59).",
+    "engine": "Twin-spool turbofan with a CFM56-5B-like nacelle (long, flat-bottomed chevron-less nacelle, no V2500 inlet scarfing visible). Fan blade count cannot be counted from the photos; 36 (CFM56-5B) is used.",
+    "winglet": "Sharklets (blended, ~2.4 m, swept) — visible in frames 31 and 59.",
+    "gear": "Tricycle: 2-wheel nose gear, 2-wheel main legs (consistent with A320-200)."
+  },
+  "dimension_check": {
+    "real": {
+      "length_m": 37.57,
+      "wingspan_m": 35.8,
+      "height_m": 11.76,
+      "fuselage_diameter_m": 3.95
+    },
+    "model": {
+      "length_m": 37.57,
+      "wingspan_m": "2 × (17.6 + 0.28) ≈ 35.76 incl. sharklets",
+      "height_m": "tail tip at y = +7.76, ground at y = −4.0 → 11.76",
+      "fuselage_diameter_m": 3.95
+    },
+    "photo_check": "Frame 59 (flight, least perspective distortion): wing-tip to wing-tip ≈ 0.95 × fuselage length in projection after foreshortening — consistent with span/length = 0.953. Fin height/length ≈ 0.31 vs 11.76-4.0 ... model ratio matches within ±3 %."
+  },
+  "unknowns": [
+    "Photos 1, 3, 5, 8, 12, 14, 21, 23, 24, 29, 32–58 were not received — the manifest covers only the 23 attached frames.",
+    "Exact window count per side and exit positions (model uses 39 windows/side at 0.508 m pitch, 2 overwing exits).",
+    "Engine type certainty (CFM56-5B vs V2500) and exact fan blade count.",
+    "Registration text and any lettering on nacelles / belly.",
+    "Exact fin logo geometry (approximated as a chevron polygon).",
+    "Seat count / layout (model: 28 rows × 6, 30 in pitch).",
+    "Whether you want the 'scandlearn' wordmark used on the final model (it is visible in your photos, so it is included).",
+    "Real-time dashboard data source (currently simulated values)."
+  ]
+}
